@@ -1,0 +1,8 @@
+{
+  "name": "Homenagem ao Chorão",
+  "description": "Um memorial interativo e afetuoso dedicado ao hamster Chorão (ex-Sophia).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

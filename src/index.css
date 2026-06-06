@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-handwritten: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Immersive UI Palette */
+  --color-warm-dark: #050505;
+  --color-warm-card: rgba(255, 255, 255, 0.05);
+  --color-warm-border: rgba(255, 255, 255, 0.1);
+  --color-hamster-pink: #ff1b6b;
+  --color-hamster-gold: #45caff;
+}
+
+@layer utilities {
+  /* Scrollbar aesthetics matching the immersive vibe */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 27, 107, 0.2);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #ff1b6b;
+  }
+}
+
+/* Custom heartbeat animation */
+@keyframes cute-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px rgba(255, 27, 107, 0.4));
+  }
+  50% {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 16px rgba(255, 27, 107, 0.8));
+  }
+}
+
+.heart-pulse {
+  animation: cute-pulse 2s infinite ease-in-out;
+}
+
+/* Slow rotate for record/music disc */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: spin-slow 15s infinite linear;
+}
